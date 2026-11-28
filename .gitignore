@@ -96,3 +96,6 @@ CMakeSettings.json
 
 # 打包产物
 *.zip
+
+# 本地留档：为了公开仓库而移出的运维脚本/私有文档（不发布，但不想丢）
+_local-only/
