@@ -1,0 +1,40 @@
+; ===========================================================================
+;  loader/version.def
+;
+;  Module-definition file for the ScumPetMod version.dll proxy.
+;
+;  The EXPORTS list below is byte-for-byte the public export surface of the
+;  real C:\Windows\System32\version.dll on Windows 10 / 11 x64 -- 17 functions,
+;  in the same (alphabetical) order and with the same names. Because the .def
+;  supplies the undecorated names, the matching stubs in version_proxy.cpp are
+;  deliberately declared WITHOUT __declspec(dllexport): exporting a symbol both
+;  from a .def and from the source makes the linker emit LNK4197.
+;
+;  Verified against the host system with:
+;      dumpbin /exports C:\Windows\System32\version.dll
+;  (17 functions, 17 names, same order; VerLanguageNameA/W are forwarded to
+;   KERNEL32 in the real DLL.)
+;
+;  Keep this list and the ExportIndex enum in version_proxy.cpp in sync.
+; ===========================================================================
+
+LIBRARY version
+
+EXPORTS
+    GetFileVersionInfoA
+    GetFileVersionInfoByHandle
+    GetFileVersionInfoExA
+    GetFileVersionInfoExW
+    GetFileVersionInfoSizeA
+    GetFileVersionInfoSizeExA
+    GetFileVersionInfoSizeExW
+    GetFileVersionInfoSizeW
+    GetFileVersionInfoW
+    VerFindFileA
+    VerFindFileW
+    VerInstallFileA
+    VerInstallFileW
+    VerLanguageNameA
+    VerLanguageNameW
+    VerQueryValueA
+    VerQueryValueW

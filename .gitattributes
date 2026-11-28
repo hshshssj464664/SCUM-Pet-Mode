@@ -1,0 +1,15 @@
+# 行尾统一：仓库里一律存 LF，Windows 侧的 .ps1/.cmd/.bat 检出为 CRLF
+* text=auto eol=lf
+
+*.ps1  text eol=crlf
+*.cmd  text eol=crlf
+*.bat  text eol=crlf
+
+# 二进制/生成物
+*.dll  binary
+*.exe  binary
+*.lib  binary
+*.pak  binary
+*.png  binary
+*.jpg  binary
+*.zip  binary

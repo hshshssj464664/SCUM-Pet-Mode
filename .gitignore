@@ -29,7 +29,7 @@
 
 # Compiled Static libraries
 *.lai
-*.la
+*.lo
 *.a
 *.lib
 
@@ -66,3 +66,33 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# ---------------------------------------------------------------------------
+# ScumPetMod: build output and local-only working directories
+# ---------------------------------------------------------------------------
+# 构建产物（CMake 生成物 + 两个 DLL 都在这里）
+build/
+out/
+
+# 本地工作目录：日志、远端取回的文件、部署快照、离线分析产物
+work/
+snapshot/
+Saved/
+PetModLogs/
+analysis/
+backup/
+
+# 运行时生成（模板在 config/ 里；真正的配置在服务器的 Saved\Config 下，不进仓库）
+PetOffsets.report.txt
+PetModState.json
+
+# IDE / 工具
+.vs/
+CMakeSettings.json
+*.user
+*.suo
+*.VC.db
+*.opendb
+
+# 打包产物
+*.zip
