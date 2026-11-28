@@ -5,7 +5,7 @@
 
 - **仓库**：<https://github.com/hshshssj464664/SCUM-Pet-Mode>
 - **问题反馈 / 功能建议**：<https://github.com/hshshssj464664/SCUM-Pet-Mode/issues>
-- **许可**：[Apache License 2.0](LICENSE)
+- **许可**：[PolyForm Noncommercial 1.0.0](LICENSE)（**仅限非商业用途**）
 
 面向 **SCUM 专用服务器**（Unreal Engine 4.27，`SCUMServer.exe`，x64）。这是**服务端** Mod：
 玩家不需要安装任何客户端组件，也不需要额外的运行库。
@@ -468,11 +468,23 @@ ctest --test-dir build -C Release --output-on-failure
 
 ## 许可
 
-本项目以 [Apache License 2.0](LICENSE) 发布。
+本项目以 **[PolyForm Noncommercial License 1.0.0](LICENSE)** 发布 —— **仅限非商业用途**。
 
-第三方组件：`third_party/minhook` 为 [MinHook](https://github.com/TsudaKageyu/minhook)
-（BSD 2-Clause，许可证随目录一起保留在 `third_party/minhook/LICENSE.txt`），
-用于在运行期挂钩 `UObject::ProcessEvent`。
+简单说（**以 `LICENSE` 全文为准**）：
+
+- **可以用**：个人游玩、私人服务器、学习研究、改代码、二次发布（需带上同样的许可与 `Required Notice` 行）；
+- **不可以**：任何商业用途 —— 包括但不限于收费服务器、以本项目或其衍生作品作为付费商品/服务的一部分、
+  或为营利公司内部业务使用；
+- 商业授权需另行联系作者。
+
+> 这不是 OSI 认可的开源许可，GitHub 上的 license 徽章会显示为 “Other”。
+
+第三方组件各自保留原许可，不因本项目换许可而改变：
+
+- `third_party/minhook`：[MinHook](https://github.com/TsudaKageyu/minhook)，BSD 2-Clause
+  （全文见 `third_party/minhook/LICENSE.txt`）；
+- `third_party/json.hpp`：[JSON for Modern C++](https://github.com/nlohmann/json) 3.11.3，MIT
+  （其中少量代码源自 Abseil，Apache-2.0，文件内已注明）。
 
 ---
 

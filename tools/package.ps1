@@ -27,9 +27,10 @@ Copy-Item -LiteralPath $ProxyDll -Destination (Join-Path $Out 'Binaries\Win64') 
 Copy-Item -LiteralPath (Join-Path $Src 'config\PetMod.example.json') `
           -Destination (Join-Path $Out 'config\PetMod.json') -Force
 
-# The customer runs this one themselves to read their machine code before there
-# is any log to read it from, so it ships at the top level next to the manuals.
-Copy-Item -LiteralPath (Join-Path $Src 'tools\machinecode.ps1') -Destination $Out -Force
+# The licence terms and the "Required Notice" line must travel with every copy of
+# the software (PolyForm Noncommercial, section "Notices"), so the package carries
+# the repo's LICENSE at its top level.
+Copy-Item -LiteralPath (Join-Path $Src 'LICENSE') -Destination $Out -Force
 
 # Every manual at the top of docs/ -- developer notes live in docs/dev/ and stay
 # behind. No name literal is needed, so the script is encoding-independent.
